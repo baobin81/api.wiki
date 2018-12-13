@@ -1,11 +1,13 @@
 To install this package you will need:
 
-PHP ^7.0
-You must then modify your composer.json file and run composer update to include the latest version of the package in your project.
+- PHP ^7.0
 
-`"require": {
+You must then modify your composer.json file and run composer update to include the latest version of the package in your project.
+```json
+"require": {
     "dingo/api": "2.0.0-alpha1"
-}`
+}
+```
 
 At this time the package is still in a developmental stage and as such does not have a stable release. You may need to set your minimum-stability to dev.
 
